@@ -1,5 +1,5 @@
 # このコードは、事前公開している以下のテンプレートを使用しています(生成AIで作成したコードを含む)
-# https://github.com/smkwlab/atcoder-env
+# https://github.com/smkwlab/atcoder-env/blob/main/atcoder-cli-nodejs/elixir/Main.ex
 defmodule Main do
   import Bitwise
 
@@ -200,7 +200,7 @@ defmodule Main do
   def yesno(false), do: "No"
 end
 
-# 出典(生成AIで作成): https://github.com/smkwlab/atcoder-env
+# 出典(生成AIで作成): https://github.com/smkwlab/atcoder-env/blob/main/atcoder-cli-nodejs/elixir/Main.ex
 defmodule MinHeap do
   @moduledoc """
   :atomics ベースのバイナリ min-heap。
@@ -284,7 +284,7 @@ defmodule MinHeap do
   end
 end
 
-# 出典(生成AIで作成): https://github.com/smkwlab/atcoder-env
+# 出典(生成AIで作成): https://github.com/smkwlab/atcoder-env/blob/main/atcoder-cli-nodejs/elixir/Main.ex
 defmodule Deque do
   @moduledoc """
   Erlang の :queue を Elixir 流のパイプラインで使いやすくしたラッパー。

@@ -1,7 +1,7 @@
 #!/usr/bin/env emacs --script
 ;; -*- lexical-binding: t -*-
 ;; このコードは、事前公開している以下のテンプレートを使用しています(生成AIで作成したコードを含む)
-;; https://github.com/smkwlab/atcoder-env
+;; https://github.com/smkwlab/atcoder-env/blob/main/atcoder-cli-nodejs/elisp/Main.el
 
 ;;
 ;; Helper functions
