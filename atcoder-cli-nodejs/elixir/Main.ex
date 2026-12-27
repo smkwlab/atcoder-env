@@ -205,6 +205,9 @@ defmodule MinHeap do
   @moduledoc """
   :atomics ベースのバイナリ min-heap。
   max-heap として使いたい場合は値を負にして push する。
+  空のとき peek / pop は nil を返す。
+  capacity を超えて push すると ArgumentError になる。
+  単一プロセス専用(複数プロセスからの同時操作は不可)。
   使い方:
     h = MinHeap.new(100_000)
     MinHeap.push(h, 3)
@@ -241,10 +244,12 @@ defmodule MinHeap do
     end
   end
 
-  def peek(h), do: :atomics.get(h, 2)
+  def peek(h), do: if(is_empty(h), do: nil, else: :atomics.get(h, 2))
 
-  def pop(h) do
-    n = :atomics.get(h, 1)
+  def pop(h), do: pop(h, size(h))
+
+  defp pop(_h, 0), do: nil
+  defp pop(h, n) do
     root = :atomics.get(h, 2)
     last = :atomics.get(h, n + 1)
     :atomics.put(h, 1, n - 1)
